@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trouve ton artisan – Alimentation</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="favicon.png">
+</head>
+<body data-category="Alimentation">
+  <header>
+    <div class="logo"><a href="index.html" style="color: inherit;">Trouve ton artisan</a></div>
+    <nav>
+      <ul>
+        <li><a href="batiment.html">Bâtiment</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="fabrication.html">Fabrication</a></li>
+        <li><a href="alimentation.html" aria-current="page">Alimentation</a></li>
+      </ul>
+    </nav>
+    <div class="search-bar">
+      <label for="search" style="color:#fff;">Rechercher</label>
+      <input type="search" id="search" placeholder="Nom, spécialité ou ville" aria-label="Rechercher un artisan">
+    </div>
+  </header>
+  <main>
+    <h2>Artisans de l’alimentation</h2>
+    <div id="list" class="artisans-grid"></div>
+  </main>
+  <footer>
+    <div class="footer-container">
+      <div>
+        <strong>Antenne de Lyon</strong><br>
+        101 cours Charlemagne<br>
+        CS 20033<br>
+        69269 Lyon CEDEX 02<br>
+        France<br>
+        +33 (0)4 26 73 40 00
+      </div>
+      <div class="legal-links">
+        <a href="#">Mentions légales</a>
+        <a href="#">Données personnelles</a>
+        <a href="#">Accessibilité</a>
+        <a href="#">Cookies</a>
+      </div>
+    </div>
+  </footer>
+  <script src="artisans.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
